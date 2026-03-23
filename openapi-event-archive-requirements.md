@@ -1,4 +1,4 @@
-# Requirements: OpenAPI Initiative Event Archive Website
+# REQUIREMENTS: OpenAPI Initiative Event Archive Website
 
 ## Overview
 
